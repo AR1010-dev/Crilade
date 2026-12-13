@@ -1,30 +1,21 @@
 #include <stdio.h>
 #include <string.h>
 
+char code_to_compile[];
 
 void read_file_and_parse (char *file[]) {
-    for (int i = 0; i < 2; i++) {
-        char filename[sizeof(file[i]) + 2];
-        strcpy(filename, file[i]);
-        strcat(filename, ".c");
-        printf("\n");
-        printf(filename);
-        printf("\n");
-        FILE *fp = fopen(filename, "r");
-        int ch;
+    printf("\n");
+    FILE *fp = fopen("main.crigul", "r");
+    int loading_timer;
+    int ch;
 
-        if (fp == NULL){
-            printf("Unable to open file.");
-            return 1;
-        }
-
-        while ((ch = fgetc(fp)) != EOF)
-            putchar(ch);
-
-        fclose(fp);
+    if (fp == NULL){
+        printf("Unable to open file.");
     }
 
-    return 0;
+    while ((ch = fgetc(fp)) != EOF)
+        loading_timer++;
+    fclose(fp);
 }
 
 int main(int argc, char *argv[]) {
