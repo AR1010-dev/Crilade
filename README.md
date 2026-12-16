@@ -1,1 +1,11 @@
-# no-ai-game-challenge
+# Crigul Programing Language
+
+## Why should I use this language?
+Hi, I'm AR10101, I'm the creator of this language. I created this language as the dream we all wanted in a programming language, the speed of C/C++, the flexibility of Python, and NOT the memory usage of Julia( no offense to the devs of Julia, they were trying to achieve this dream too, but I think on the way they sort of forgot that memory/ram are quite valuable these days). So I have created this in-dev programming language, though it is nowhere near being close to finished, as I suck at programming. But I am learning and I don't want to leave this project behind, mostly because I wanted to do this since I was 9-years-old. So it would both benefit you in making your game/application/hosting-service on this and it would make the 9-year-old me very happy! Also I have noticed the increased number of exploits that have been created using AI, like the recent exploit that caused lots of data breaches (Java2Shell, holy moly 0-day-exploit 😭). In Java I honestly have started feeling a little uncomfortable as before this there was another Java exploit called Log4j, which also in its right caused lots of harm and is apparently still being used today! I don't want to discredit Java as it has been utilized to make Minecraft and I love Minecraft, but I still feel a little bit wobbly on that decision. I have researched this and it seems that "Datadog believes this may be due to the fact that there are many prevalent vulnerabilities in popular Java libraries, such as Tomcat, Spring Framework, Apache Struts, Log4j, and ActiveMQ.", and also, "Java is the language that’s most prone to third-party vulnerabilities"(https://sdtimes.com/security/report-java-is-the-language-thats-most-prone-to-third-party-vulnerabilities/). Although you can see that C has the most exploits that are public, the Java ones are more public I guess, but I don't want this to be an essay on why Java sucks (also it doesn't). The point is I will try to make it so that the program has ZERO internal exploits as much as possible.
+<img width="811" height="545" alt="Vulnerability-Charts" src="https://github.com/user-attachments/assets/35ffa800-90a2-49d5-84ac-0e82720d77a3" />
+##Update features to come for update 0/0:1
+- [Create base syntax for program]
+- [Create math functions for program]
+- [Create parsing for the program]
+- [Create compiler and finish]
+- [Create basic library functioning and finish]
