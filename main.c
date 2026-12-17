@@ -1,12 +1,11 @@
 #include <stdio.h>
 #include <string.h>
 
-char code_to_compile[];
-
 void read_file_and_parse (char *file[]) {
     printf("\n");
-    FILE *fp = fopen("main.crigul", "r");
+    FILE *fp = fopen("main.ct", "r");
     int loading_timer;
+    char file_line[100];
     int ch;
 
     if (fp == NULL){
@@ -14,7 +13,16 @@ void read_file_and_parse (char *file[]) {
     }
 
     while ((ch = fgetc(fp)) != EOF)
-        loading_timer++;
+        fscanf(fp, "%[^\n]", file_line);
+        if (file_line[0] == 't' && file_line[1] == 'w' && file_line[2] == ':') {
+            for (int i = 3; i < strlen(file_line); i++) {
+                printf("%c", file_line[i]);
+            }
+        }
+        else {
+            printf("eror??");
+        }
+    
     fclose(fp);
 }
 
