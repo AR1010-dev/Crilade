@@ -11,16 +11,19 @@ void read_file_and_parse (char *file[]) {
     double line;
     int ch;
 
+
     if (fp == NULL){
         printf("Unable to open file.");
     }
 
-    fscanf(fp, "%[^\n]", file_line);
+    fscanf(fp, "%*[^\n]", file_line);
+
     if (file_line[0] == 't' && file_line[1] == 'w' && file_line[2] == ':') {
         for (int i = 3; i < strlen(file_line); i++) {
             printf("%c", file_line[i]);
         }
     }
+
     else if (file_line[0] == 'c' && file_line[1] == 'a' && file_line[2] == 'l' && file_line[3] == 'c' && file_line[4] == ':') {
         char expression[255] = {0};
         for (int i = 5; i < strlen(file_line); i++) {
@@ -28,9 +31,11 @@ void read_file_and_parse (char *file[]) {
         }
         printf("%g", te_interp(expression, 0));
     }
+
     else {
-        printf("Invalid command in file.");
+        printf("me no dum dum, u dum dum, here bum bum: %s", file_line);
     }
+
     fclose(fp);
 }
 
